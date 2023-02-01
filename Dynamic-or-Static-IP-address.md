@@ -1,0 +1,19 @@
+The gpio 6i6o device will start, out-of-the-box, with a dynamic address (DHCP).
+
+## Set a static IP address
+
+Start situation: the device has started with an address obtained from a DHCP server, and you would like to change that to a static address.
+
+### Web Landing Page
+Go to the device http landing page: note the ip address in the display of the device, just under the word 'Input'. Surf to that address and you will get the following screen:
+
+![Screenshot 2023-02-01 at 11 02 32](https://user-images.githubusercontent.com/4082369/216064538-b7a4bfa2-7bc3-4432-bb36-c3d1830c90bb.png)
+
+### Network
+Go to the tab `network`
+
+![Screenshot 2023-02-01 at 15 05 31](https://user-images.githubusercontent.com/4082369/216064719-c36e6497-67ba-4a7a-abae-e7bc3cc9b909.png)
+
+Click on the `use static IP address:` radio button and fill out the given IP address, subnetmask, gateway and DNS.
+
+![Screenshot 2023-02-01 at 15 11 35](https://user-images.githubusercontent.com/4082369/216066192-0ec26a00-ea51-44e5-b96c-de99b3b30a5e.png)
