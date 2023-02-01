@@ -5,7 +5,7 @@ The primary interface for Ethernet to GPO and GPI to Ethernet is done through OS
 You might recognize this format, it is exactly the same as the [companion](https://bitfocus.io/companion) interface - that allows for some nifty interacting between the two.
 
 ## Bank number
-Similar to a `channel`, a way to set multiple devices on the same network apart. Be default the Bank number is 1. This could be any number, larger than zero and less that 65535. This number is checked again for incoming messages and is included in outgoing messages (so the same bankNr for in~ and output).
+Similar to a `channel`, a way to set multiple devices on the same network apart. Be default the Bank number is 1. This could be any number, larger than zero and less that 65535. This number is checked again for incoming messages and is included in outgoing messages (so the same bankNr for in~ and output). Incoming messages with a different bank number will be ignored.
 
 Set bank number in the web interface.
 
