@@ -32,4 +32,8 @@ OK, you are ready to `Install` the firmware.
 
 Progress will be shown in the browser, but also on the screen of the device.
 
+![Screenshot 2023-02-01 at 14 03 09](https://user-images.githubusercontent.com/4082369/216050864-b7b09886-bdac-490a-ae14-fd4b90d6e0f7.png)
+
+![IMG_9510](https://user-images.githubusercontent.com/4082369/216051094-6ac504a1-8761-4705-9158-3b2b91f81b0e.JPG)
+
 After a successful install, the device will reboot automatically. All done!
