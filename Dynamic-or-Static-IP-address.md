@@ -17,3 +17,9 @@ Go to the tab `network`
 Click on the `use static IP address:` radio button and fill out the given IP address, subnetmask, gateway and DNS.
 
 ![Screenshot 2023-02-01 at 15 11 35](https://user-images.githubusercontent.com/4082369/216066192-0ec26a00-ea51-44e5-b96c-de99b3b30a5e.png)
+
+Then hit the Save button. The system indicate that the changes are accepted and that they will take effect after Reboot. 
+
+![Screenshot 2023-02-01 at 15 29 14](https://user-images.githubusercontent.com/4082369/216074057-0d7e2d74-04e5-467f-b5ac-d8707ea81863.png)
+
+After reboot, the device will be available on its new address (change the address in the browser if you would like to access it again).
