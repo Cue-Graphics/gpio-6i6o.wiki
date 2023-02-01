@@ -24,6 +24,8 @@ An OSC message without an argument (`/press/bank/1/1`) will close a contact and 
 ### OSC message with argument
 When an argument is provided (either 1 or 0), the contact is kept closed (1) or opened (0) permanently until another message is received.
 
+![Screenshot 2023-02-01 at 16 18 48](https://user-images.githubusercontent.com/4082369/216083512-fe36e670-36bf-46d5-aaae-0cef9667508c.png)
+
 ## GPI to Ethernet
 
 ### Target Host and Port
