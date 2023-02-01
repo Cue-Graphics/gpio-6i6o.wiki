@@ -39,3 +39,29 @@ By default, these values are not set and no outgoing messages will be sent when 
 
 ### Contact changes
 By default, a OSC bundle is sent when contact closes, not when it opens again. This behaviour can be changed in the web interface, generating also a message when the contact opens again.
+
+## Using CURL to set the settings
+
+All the above setting can be sent to the device using CURL, Insomnia or Postman (or any other REST API tool).
+
+Example: 
+
+```
+curl --request POST \
+  --url http://192.168.0.178/osc \
+  --header 'Content-Type: application/json' \
+  --data '{
+{
+  'bank': 1,
+  'ethernet_to_gpo': {
+    'port': 12321,
+    'autoUpDuration': 15
+  },
+  'gpi_to_ethernet': {
+    'host': '0.0.0.0',
+    'port': 12321,
+    'reactOnContactClosed': true,
+    'reactOnContactOpen': false
+  }
+}
+```
