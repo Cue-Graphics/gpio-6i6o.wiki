@@ -21,6 +21,8 @@ Defaults to 12321, could be any number between 1024 and 65535. Set it through th
 ### _Argumentless_ message and 'auto open'
 An OSC message without an argument (`/press/bank/1/1`) will close a contact and automatically open it again after the set time. This time by default 15 milliseconds. Set it through the web interface.
 
+### OSC message with argument
+When an argument is provided (either 1 or 0), the contact is kept closed (1) or opened (0) permanently until another message is received.
 
 ## GPI to Ethernet
 
