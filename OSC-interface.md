@@ -18,8 +18,16 @@ Hit the `Save` button and changes will take effect immediately (no reboot needed
 ### Listening port:
 Defaults to 12321, could be any number between 1024 and 65535. Set it through the web interface. A factory reset puts this number back to 12321.
 
-### Argumentless message
+### _Argumentless_ message and 'auto open'
 An OSC message without an argument (`/press/bank/1/1`) will close a contact and automatically open it again after the set time. This time by default 15 milliseconds. Set it through the web interface.
 
 
 ## GPI to Ethernet
+
+### Target Host and Port
+When a contact is closed on the gpio 6i6o port, it generates an OSC message and sent to a `host` on a `port`.
+
+Example: if contact 4 is closed, OSC bundle `/press/bank/1/4` is sent to `192.168.0.100` on port `12321`.
+
+### Contact changes
+By default, a OSC bundle is sent when contact closes, not when it opens again. This behaviour can be changed in the web interface, generating also a message when the contact opens again.
