@@ -12,3 +12,14 @@ Set bank number in the web interface.
 ![Screenshot 2023-02-01 at 16 03 47](https://user-images.githubusercontent.com/4082369/216079638-0101a87f-f759-4895-bf8b-6f54accbcc4f.png)
 
 Hit the `Save` button and changes will take effect immediately (no reboot needed).
+
+## Ethernet to GPO
+
+### Listening port:
+Defaults to 12321, could be any number between 1024 and 65535. Set it through the web interface. A factory reset puts this number back to 12321.
+
+### Argumentless message
+An OSC message without an argument (`/press/bank/1/1`) will close a contact and automatically open it again after the set time. This time by default 15 milliseconds. Set it through the web interface.
+
+
+## GPI to Ethernet
