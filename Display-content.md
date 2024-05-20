@@ -2,27 +2,20 @@
 
 (somehow difficult the get crisp photo of the display)
 
-## OSC
-The primary protocol served by the device.
+## Screen content
+- Upper left corner: `OSC`, the primary protocol served by the device.
+- Upper right corner: device name `gpio6i6o*220` as advertised via Multicast DNS/Bonjour
+- 2nd line right corner: `DHCP`, ip address was obtained via DHCP. Alternative is `Static`.
+- 2nd line right corner: `Bank:1`, Message Bank this server is listening on.
+- Input: `host` and `port` of this device (port 12321 is default).
+- Output: `host` and `port` of remote device. If not set, this line will be empty
 
-## Bonjourname gpio6i6o*178
-The name as advertised by bonjour (Multicast DNS).
+Change these values via the device API of via the UI of the device. Put the above ip in a browser and press return.
+
+## Multicast DNS/Bonjour name 
 
 The MacOS discovery tool shows the gpio 6i6o:
 
 ![Screenshot 2024-05-20 at 17 06 12](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/1408c5a9-e88c-4884-8d2f-1df26a255512)
 ## DHCP
 Indicates Dynamic (DHCP) or Static address.
-
-## Bank: 1
-The active bankNr. Received messages need to have this bank, and outgoing messaging will carry this bankNr.
-
-## input
-IP adres of the device and listening network port (defaults to 12321).
-
-Set the port to 0 to stop listening to incoming messages (led light will then be dim).
-
-## Output
-
-Target host and port that will receive OSC messages.
-Set target host or port to 0 to deactivate outgoing OSC messages.
