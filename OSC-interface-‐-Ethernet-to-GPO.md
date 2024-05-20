@@ -12,3 +12,5 @@ An OSC message without an argument (`/press/bank/1/1`) will close a contact and 
 When an argument is provided (either 1 or 0), the contact is kept closed (1) or opened (0) permanently until another message is received.
 
 ![Screenshot 2024-05-20 at 19 40 04](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/4713a847-0eb0-4220-841a-5c9388c37193)
+
+Hit the `Save` button and changes will take effect immediately (no reboot needed).
