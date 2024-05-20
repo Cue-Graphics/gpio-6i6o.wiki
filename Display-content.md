@@ -10,7 +10,7 @@
 - Input: `host` and `port` of this device (port 12321 is default).
 - Output: `host` and `port` of remote device. If not set, this line will be empty
 
-Change these values via the device API of via the UI of the device. Put the above ip in a browser and press return.
+Change these values via the device API of via the UI of the device. Put the above ip (in this example: `http://192.168.0.220`) in a browser and press return.
 
 ## Multicast DNS/Bonjour name 
 
