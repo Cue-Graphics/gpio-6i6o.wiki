@@ -9,6 +9,6 @@ Similar to a `channel`, a way to set multiple devices on the same network apart.
 
 Set bank number in the web interface.
 
-![Screenshot 2023-02-01 at 16 03 47](https://user-images.githubusercontent.com/4082369/216079638-0101a87f-f759-4895-bf8b-6f54accbcc4f.png)
+![Screenshot 2024-05-20 at 17 33 02](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/8162b210-96cb-4b26-b95b-5f7553e518d7)
 
 Hit the `Save` button and changes will take effect immediately (no reboot needed).
