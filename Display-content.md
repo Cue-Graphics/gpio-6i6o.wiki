@@ -1,4 +1,4 @@
-![IMG_6E413CCD616D-1](https://user-images.githubusercontent.com/4082369/216140862-0f52febb-effd-4259-bd80-7a948109f3f6.jpeg)
+![IMG_1442](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/2b1cc0ba-51e4-460b-8270-5952fe3dd2c4)
 
 (somehow difficult the get crisp photo of the display)
 
@@ -10,8 +10,7 @@ The name as advertised by bonjour (Multicast DNS).
 
 The MacOS discovery tool shows the gpio 6i6o:
 
-![Screenshot 2023-02-01 at 20 18 54](https://user-images.githubusercontent.com/4082369/216141508-e608bc0b-e1e9-4428-bc2f-5e8f8b4737e4.png)
-
+![Screenshot 2024-05-20 at 17 06 12](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/1408c5a9-e88c-4884-8d2f-1df26a255512)
 ## DHCP
 Indicates Dynamic (DHCP) or Static address.
 
