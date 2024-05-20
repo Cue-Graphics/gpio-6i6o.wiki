@@ -22,15 +22,10 @@ Example:
 
 ```
 curl --request POST \
-  --url http://192.168.0.178/osc \
+  --url http://192.168.0.220/osc \
   --header 'Content-Type: application/json' \
   --data '{
 {
-  'bank': 1,
-  'ethernet_to_gpo': {
-    'port': 12321,
-    'autoUpDuration': 15
-  },
   'gpi_to_ethernet': {
     'host': '0.0.0.0',
     'port': 12321,
