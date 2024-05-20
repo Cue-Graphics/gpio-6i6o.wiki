@@ -5,7 +5,7 @@ When a contact is closed on the gpio 6i6o port, it generates an OSC message and 
 
 Example: if contact 4 is closed, OSC bundle `/press/bank/1/4` is sent to `192.168.0.100` on port `12321`.
 
-**By default**, these values are not set and **no** outgoing messages will be sent when a GPI contact closes. The leds on the front of the device will **not** be lit. **When you provide a host and port, the leds will light up.**
+**By default**, these values are not set and **no** outgoing messages will be sent when a GPI contact closes. The leds on the front of the device will **not** be lit. **When you provide a host and port (and Save), the leds will light up.**
 
 ![Screenshot 2024-05-20 at 19 40 04 (1)](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/a44ca78b-d91e-4a09-ac19-e2a2f9907191)
 
