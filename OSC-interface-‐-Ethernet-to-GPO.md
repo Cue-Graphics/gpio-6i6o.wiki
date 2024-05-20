@@ -14,3 +14,22 @@ When an argument is provided (either 1 or 0), the contact is kept closed (1) or 
 ![Screenshot 2024-05-20 at 19 40 04](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/4713a847-0eb0-4220-841a-5c9388c37193)
 
 Hit the `Save` button and changes will take effect immediately (no reboot needed).
+
+## Using CURL to set the settings
+
+All the above setting can be sent to the device using CURL, Insomnia or Postman (or any other REST API tool).
+
+Example: 
+
+```
+curl --request POST \
+  --url http://192.168.0.220/osc \
+  --header 'Content-Type: application/json' \
+  --data '{
+{
+  'ethernet_to_gpo': {
+    'port': 12321,
+    'autoUpDuration': 15
+  }
+}
+```
