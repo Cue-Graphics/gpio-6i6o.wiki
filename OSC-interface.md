@@ -9,3 +9,19 @@ Set bank number in the web interface.
 ![Screenshot 2024-05-20 at 17 33 02](https://github.com/Cue-Graphics/gpio-6i6o/assets/4082369/8162b210-96cb-4b26-b95b-5f7553e518d7)
 
 Hit the `Save` button and changes will take effect immediately (no reboot needed).
+
+## Using CURL to set the settings
+
+All the above setting can be sent to the device using CURL, Insomnia or Postman (or any other REST API tool).
+
+Example: 
+
+```
+curl --request POST \
+  --url http://192.168.0.220/osc \
+  --header 'Content-Type: application/json' \
+  --data '{
+{
+  'bank': 1
+}
+```
